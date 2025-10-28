@@ -1,5 +1,5 @@
 Name:		avogadrolibs
-Version:	1.100.0
+Version:	1.102.1
 Release:	1
 Summary:	An advanced molecular editor
 License:	BSD
@@ -16,6 +16,7 @@ BuildRequires:	cmake
 BuildRequires:	boost-devel
 BuildRequires:	cmake(Spglib)
 BuildRequires:	cmake(ECM)
+BuildRequires:	cmake(JKQTPlotter6)
 BuildRequires:	pkgconfig(eigen3)
 BuildRequires:	pkgconfig(glew)
 BuildRequires:	pkgconfig(Qt6Concurrent)
