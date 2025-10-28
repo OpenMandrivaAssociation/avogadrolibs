@@ -86,6 +86,10 @@ tar -xf %{SOURCE4} && mv fragments-%{version} ../fragments
 # Somehow lib64 becomes lib6464 here...
 sed -i -e 's,6464,64,g;s,3232,32,g;s,x32x32,x32,g' %{buildroot}%{_libdir}/cmake/avogadrolibs/AvogadroLibsConfig.cmake
 
+# Load the package for a hard dependency before
+# referencing it
+sed -i -e '/CMAKE_IMPORT_FILE_VERSION 1/ifind_package(JKQTPlotter6 REQUIRED)' %{buildroot}%{_libdir}/cmake/avogadrolibs/AvogadroLibsTargets.cmake
+
 %files
 %doc %{_docdir}/AvogadroLibs/
 %{_libdir}/*.so.*
