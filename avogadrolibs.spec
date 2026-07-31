@@ -1,6 +1,6 @@
 Name:		avogadrolibs
-Version:	1.102.1
-Release:	2
+Version:	2.0.0
+Release:	1
 Summary:	An advanced molecular editor
 License:	BSD
 Group:		Sciences/Chemistry

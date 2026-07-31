@@ -1,5 +1,5 @@
 sources:
-  avogadrolibs-1.102.1.tar.gz: 8e50ecc517a76ae47fc08bb4f2986ce1d82e2dbf
-  crystals-1.102.1.tar.gz: ccc68aaff1043c5563c842a1b680682c7f59df60
-  fragments-1.102.1.tar.gz: 22375367a9c20b4db7b0fed5bfafa3f924a28310
-  molecules-1.102.1.tar.gz: 16e12ffbdf1f043e791f72d158fde4b5ade12900
+  avogadrolibs-2.0.0.tar.gz: 05e58bd8133252a55fbd99cda75adbaf08b22711
+  crystals-2.0.0.tar.gz: c35e0c05bf957c3e60f81c34559f6c5a033aa857
+  fragments-2.0.0.tar.gz: 8b265c58da8e907e47f40a0c503d1c400cad9c2d
+  molecules-2.0.0.tar.gz: b6383e93ef80a1fe43f4f846f9daf23dd8af79ce
