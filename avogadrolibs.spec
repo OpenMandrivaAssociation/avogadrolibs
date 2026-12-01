@@ -1,5 +1,5 @@
 Name:		avogadrolibs
-Version:	2.0.0
+Version:	2.1.0
 Release:	1
 Summary:	An advanced molecular editor
 License:	BSD
@@ -55,7 +55,7 @@ features and goals of the Avogadro project:
 %package	devel
 Summary:	Development files for %{name}
 Group:		Development/Other
-Requires:	%{name} >= %{version}-%{release}
+Requires:	%{name} = %{EVRD}
 Requires:	pkgconfig(glew)
 Requires:	spglib-devel
 Provides:	avogadro2-devel = %{version}-%{release}
@@ -77,7 +77,6 @@ tar -xf %{SOURCE4} && mv fragments-%{version} ../fragments
 	-DOpenGL_GL_PREFERENCE=GLVND \
         -DAvogadroLibs_SOURCEDATA_DIR:STATIC=%{builddir} \
         -DQT_VERSION=6 \
-        -DBUILD_MOLEQUEUE=OFF \
 	-G Ninja
 
 %ninja_build
