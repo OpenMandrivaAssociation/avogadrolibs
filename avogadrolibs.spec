@@ -13,10 +13,11 @@ Source100:	avogadrolibs.rpmlintrc
 #Patch1:		avogadro2-libs-1.94.0-do_not_download_external_files.patch
 
 BuildRequires:	cmake
+BuildRequires:	clang
 BuildRequires:	boost-devel
 BuildRequires:	cmake(Spglib)
 BuildRequires:	cmake(ECM)
-BuildRequires:	cmake(JKQTPlotter6)
+BuildRequires:	ninja
 BuildRequires:	pkgconfig(eigen3)
 BuildRequires:	pkgconfig(glew)
 BuildRequires:	pkgconfig(Qt6Concurrent)
@@ -77,6 +78,7 @@ tar -xf %{SOURCE4} && mv fragments-%{version} ../fragments
 	-DOpenGL_GL_PREFERENCE=GLVND \
         -DAvogadroLibs_SOURCEDATA_DIR:STATIC=%{builddir} \
         -DQT_VERSION=6 \
+	-DUSE_PLOTTER:BOOL=OFF \
 	-G Ninja
 
 %ninja_build
@@ -86,10 +88,6 @@ tar -xf %{SOURCE4} && mv fragments-%{version} ../fragments
 
 # Somehow lib64 becomes lib6464 here...
 sed -i -e 's,6464,64,g;s,3232,32,g;s,x32x32,x32,g' %{buildroot}%{_libdir}/cmake/avogadrolibs/AvogadroLibsConfig.cmake
-
-# Load the package for a hard dependency before
-# referencing it
-sed -i -e '/CMAKE_IMPORT_FILE_VERSION 1/ifind_package(JKQTPlotter6 REQUIRED)' %{buildroot}%{_libdir}/cmake/avogadrolibs/AvogadroLibsTargets.cmake
 
 %files
 %doc %{_docdir}/AvogadroLibs/
