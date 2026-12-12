@@ -13,7 +13,6 @@ Source100:	avogadrolibs.rpmlintrc
 #Patch1:		avogadro2-libs-1.94.0-do_not_download_external_files.patch
 
 BuildRequires:	cmake
-BuildRequires:	clang
 BuildRequires:	boost-devel
 BuildRequires:	cmake(Spglib)
 BuildRequires:	cmake(ECM)
